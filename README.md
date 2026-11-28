@@ -1,24 +1,29 @@
 🎮 Mazo Games
 
-Small team. Big ideas. Games made with passion.
+Mały zespół. Wielkie pomysły. Gry tworzone z pasją.
 
-We are Mazo Games – a small independent game development team based in Mazovia, Poland.
+Witamy w Mazo Games – niezależnej grupie tworzącej gry, pochodzącej z Mazowsza.
 
-We're a group of 3–4 people passionate about creating games, designing stories and building unique worlds. From random ideas to playable experiences, we turn our imagination into something you can actually play.
+Jesteśmy niewielkim zespołem liczącym 3–4 osoby, których łączy pasja do gier, kreatywność i chęć tworzenia własnych projektów.
 
-🚀 What we do
+Wymyślamy historie, budujemy światy i zamieniamy pomysły w gry. Nie boimy się eksperymentować, uczyć nowych rzeczy i podejmować kolejnych wyzwań.
 
-- 🎮 Game development
-- 📖 Storytelling & worldbuilding
-- 💡 Creative ideas and experiments
-- 🛠️ Learning, creating and having fun along the way
+🚀 Czym się zajmujemy?
 
-👥 Who we are
+- 🎮 Tworzeniem gier
+- 📖 Projektowaniem fabuły i historii
+- 🌍 Budowaniem wirtualnych światów
+- 💡 Realizowaniem kreatywnych pomysłów
+- 🛠️ Eksperymentowaniem i rozwijaniem umiejętności
 
-A small team with big ambitions. We may not be a huge studio, but we've got ideas, creativity and a willingness to make something awesome.
+👥 Nasz zespół
 
-📍 Based in
+Nie jesteśmy wielkim studiem z setkami pracowników. Jesteśmy małą ekipą, która chce tworzyć ciekawe projekty i dobrze się przy tym bawić.
 
-Mazovia, Poland 🇵🇱
+📍 Skąd jesteśmy?
 
-Mazo Games – Made in Mazovia. Built for fun.
+Mazowsze, Polska 🇵🇱
+
+---
+
+Mazo Games – Tworzone na Mazowszu. Z pasją do gier.
